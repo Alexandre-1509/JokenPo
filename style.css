@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("https://fastly.picsum.photos/id/998/1600/900.jpg?hmac=DzpAhEuWH2FV45EUghRnPNmIWaBJ4PGYdVeV9abjG8g") no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 20px;
+    background-color: #FFF;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.buttons {
+    display: flex;
+    margin: 30px 0;
+    gap: 40px;
+}
+
+button {
+    padding: 10px;
+    font-size: 50px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: opacity 0.5s ease-in-out;
+}
+
+button:hover {
+    opacity: .7;
+}
+
+#rock {
+    background-color: #A200FF;
+}
+
+#paper {
+    background-color: #9EE01A;
+}
+
+#scissors {
+    background-color: #7DBEED
+}
+
+p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.your-score span{
+    color: rgb(21, 64, 137)
+}
+
+.machine-score span{
+    color: rgb(224, 71, 15)
+}
